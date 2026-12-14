@@ -5,6 +5,9 @@ Building high-load multi-tenant web platforms, isolated Web Components, fast Nex
 
 ---
 
+#### Featured Open Source
+- **[pr-lens-mcp](https://github.com/TokArsi/pr-lens-mcp)** — Lightweight, read-only, token-budgeted **Model Context Protocol (MCP)** server for **GitHub** and **any GitLab instance** (`gitlab.com` & self-hosted). Noise-filtered PR/MR diffs, unresolved review thread filtering, and cleaned failing CI job log excerpts for AI coding agents.
+
 #### What I Focus On
 - **Architecture & Scale:** Multi-tenant monorepos (`pnpm` + Turborepo), React 19, Next.js (App Router, Multi-Zone, SSR/ISR), isolated Web Components, and white-label Vite builds.
 - **Measured Web Performance:** Kubernetes pod profiling and Next.js caching strategies (cut SSR CPU usage by 4–7×, 148 → 914 RPS), virtualization, and Core Web Vitals optimization.
