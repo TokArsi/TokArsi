@@ -1,0 +1,19 @@
+### Hi, I'm Arsen Toktogonov
+
+**Senior Frontend Engineer · AI-Native Product Engineer** (4+ years in production)  
+Building high-load multi-tenant web platforms, isolated Web Components, fast Next.js SSR apps, and deterministic AI-agent developer tooling.
+
+---
+
+#### What I Focus On
+- **Architecture & Scale:** Multi-tenant monorepos (`pnpm` + Turborepo), React 19, Next.js (App Router, Multi-Zone, SSR/ISR), isolated Web Components, and white-label Vite builds.
+- **Measured Web Performance:** Kubernetes pod profiling and Next.js caching strategies (cut SSR CPU usage by 4–7×, 148 → 914 RPS), virtualization, and Core Web Vitals optimization.
+- **Full-Stack & DevEx:** Node.js (ESM, OOP/Decorators), PostgreSQL, message brokers, reusable CI/CD components, Vitest / Playwright / type-level testing.
+- **AI-Native Engineering:** Custom **Model Context Protocol (MCP)** servers, multi-agent coding workflows, and deterministic lint/type/architecture guardrails.
+
+#### Core Stack
+`TypeScript` · `React 19` · `Next.js` · `Node.js` · `PostgreSQL` · `Web Components` · `Vite` · `Turborepo` · `Vitest` · `Playwright` · `Docker` · `MCP`
+
+#### Connect
+- **Email:** ares.r.023@gmail.com
+- **Location:** Bishkek, Kyrgyzstan (UTC+6) · Open to Worldwide Remote (B2B)
