@@ -5,6 +5,7 @@
 **Senior Frontend Engineer · AI-Native Product Engineer**  
 Bishkek, Kyrgyzstan (`UTC+6`) · Open to Worldwide Remote (`B2B`)
 
+[![Blog](https://img.shields.io/badge/Blog-tokarsi.github.io-18181B?style=flat-square&logo=rss&logoColor=white)](https://tokarsi.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arsen-toktogonov-2a5691456)
 [![Email](https://img.shields.io/badge/Email-ares.r.023%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:ares.r.023@gmail.com)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-react--video--teleport-18181B?style=flat-square&logo=githubpages&logoColor=white)](https://tokarsi.github.io/react-video-teleport/)
@@ -34,6 +35,13 @@ I build **high-load multi-tenant web platforms**, **isolated Web Components**, *
 | **Measured Performance** | Kubernetes pod profiling (cut Next.js SSR CPU by **4–7×**, `148 → 914 RPS` without unnecessary Redis), OS-level browser memory profiling, Core Web Vitals |
 | **Full-Stack & DevEx** | Node.js (ESM, OOP/Decorators), PostgreSQL, message brokers, IBM Maximo / Java 8 integrations, reusable GitLab CI/CD components, Vitest & Playwright |
 | **AI-Native Engineering** | Custom Model Context Protocol (MCP) servers, AST lint guardrails, multi-agent coding workflows (`Claude Code`, `OMP`), strict type-level & i18n CI gates |
+
+---
+
+### Writing & Benchmarks
+
+- **[We Benchmarked `<iframe>` PDFium vs. `pdf.js` Across the Entire Chrome Process Tree](https://tokarsi.github.io/posts/iframe-vs-pdfjs/)** — OS process-tree RAM, HTTP 206 + `disableStream`, +164% heap leak fix, and iOS 16.7M canvas pixel cap.
+- **[One `cookies()` Call Choked Our Next.js Pods at 20 RPS. We Cut SSR CPU by 6× Without Redis](https://tokarsi.github.io/posts/nextjs-ssr-without-redis/)** — 400m Kubernetes pod profiling, 148 → 914 RPS prototype, and stateless ISR vs. Redis trade-offs.
 
 ---
 
