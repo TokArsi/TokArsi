@@ -40,8 +40,8 @@ I build **high-load multi-tenant web platforms**, **isolated Web Components**, *
 
 ### Writing & Benchmarks
 
-- **[We Benchmarked `<iframe>` PDFium vs. `pdf.js` Across the Entire Chrome Process Tree](https://tokarsi.github.io/posts/iframe-vs-pdfjs/)** — OS process-tree RAM, HTTP 206 + `disableStream`, +164% heap leak fix, and iOS 16.7M canvas pixel cap.
-- **[One `cookies()` Call Choked Our Next.js Pods at 20 RPS. We Cut SSR CPU by 6× Without Redis](https://tokarsi.github.io/posts/nextjs-ssr-without-redis/)** — 400m Kubernetes pod profiling, 148 → 914 RPS prototype, and stateless ISR vs. Redis trade-offs.
+- **[Benchmarking `<iframe>` (PDFium) vs. `pdf.js` in Chrome](https://tokarsi.github.io/posts/iframe-vs-pdfjs/)** — Chrome process-tree RSS, HTTP 206 + `disableStream`, forced-GC heap leak, and iOS canvas pixel cap.
+- **[Why our Next.js pods topped out at 20 RPS (and why we skipped Redis)](https://tokarsi.github.io/posts/nextjs-ssr-without-redis/)** — 400m Kubernetes pod profiling, 148 → 914 RPS prototype, and stateless ISR vs. Redis.
 
 ---
 
