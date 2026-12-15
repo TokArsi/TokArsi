@@ -20,5 +20,6 @@ Building high-load multi-tenant web platforms, isolated Web Components, fast Nex
 `TypeScript` · `React 19` · `Next.js` · `Node.js` · `PostgreSQL` · `Web Components` · `Vite` · `Turborepo` · `Vitest` · `Playwright` · `Docker` · `MCP`
 
 #### Connect
+- **LinkedIn:** [linkedin.com/in/arsen-toktogonov-2a5691456](https://www.linkedin.com/in/arsen-toktogonov-2a5691456)
 - **Email:** ares.r.023@gmail.com
 - **Location:** Bishkek, Kyrgyzstan (UTC+6) · Open to Worldwide Remote (B2B)
